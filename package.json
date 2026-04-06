@@ -1,0 +1,31 @@
+{
+  "name": "eventim-monitor",
+  "version": "1.0.0",
+  "description": "Local monitor for CSM Corona Brașov hockey events on Eventim Romania",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "ts-node src/index.ts",
+    "watch": "ts-node src/index.ts watch",
+    "check": "ts-node src/index.ts check",
+    "clean": "rm -rf dist",
+    "typecheck": "tsc --noEmit",
+    "simulate": "ts-node scripts/simulate-detection.ts"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "node-notifier": "^10.0.1",
+    "nodemailer": "^8.0.4"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.0",
+    "@types/node-notifier": "^8.0.5",
+    "@types/nodemailer": "^8.0.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.4.5"
+  }
+}
